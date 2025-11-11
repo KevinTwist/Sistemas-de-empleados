@@ -1,0 +1,14 @@
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.AssemblyInfoInputs.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.AssemblyInfo.cs
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.csproj.CoreCompileInputs.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\bin\Debug\net8.0\Sistemas de empleados.exe
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\bin\Debug\net8.0\Sistemas de empleados.deps.json
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\bin\Debug\net8.0\Sistemas de empleados.runtimeconfig.json
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\bin\Debug\net8.0\Sistemas de empleados.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\bin\Debug\net8.0\Sistemas de empleados.pdb
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\refint\Sistemas de empleados.dll
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.pdb
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\Sistemas de empleados.genruntimeconfig.cache
+C:\Users\kevin\Desktop\TOP MASS\Cuatrimestre 2\Desarrollo de Sistemas Orientado a Objetos\SEGUNDA PARTE DOO\Sistemas de empleados\obj\Debug\net8.0\ref\Sistemas de empleados.dll
